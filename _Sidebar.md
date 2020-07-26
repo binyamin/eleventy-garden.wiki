@@ -1,2 +1,3 @@
 - [Home](./)
 - [FAQ](./faq)
+- [Getting Started](./Getting-Started)
