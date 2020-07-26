@@ -1,5 +1,3 @@
-# Getting started
-
 **First Steps**
 - Duplicate this repository by clicking <kbd>Use this template</kbd>
 - Clone the repository locally
