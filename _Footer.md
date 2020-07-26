@@ -1,0 +1,1 @@
+Questions? [Open an issue](https://github.com/b3u/eleventy-garden/issues/new)!
