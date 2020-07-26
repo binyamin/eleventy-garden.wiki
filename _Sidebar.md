@@ -1,1 +1,1 @@
-- https://11ty.dev
+[Eleventy Docs](https://11ty.dev/docs)
