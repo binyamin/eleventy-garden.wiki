@@ -1,1 +1,1 @@
-[Eleventy Docs](https://11ty.dev/docs)
+| [Eleventy Docs](https://11ty.dev/docs) |
