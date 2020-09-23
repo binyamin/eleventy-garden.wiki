@@ -1,5 +1,6 @@
 - [Home](./)
-- [FAQ](./faq)
-- [Getting Started](./Getting-Started)
+- [[FAQ]]
+- [[Getting Started]]
+- [[Syncing your template]]
 - Links
   - [Eleventy Docs](https://11ty.dev/docs)
