@@ -1,6 +1,8 @@
 **Q**: Can I have subfolders in my notes?\
 **A**: Of course! Remember to link to the subfolder, like `[[ subfolder/note ]]`.
 
+<div id="q1">
+
 **Q**: How do I update the template to the newest version?\
 **A**: Just use a couple of git commands.
 ```shell
@@ -18,3 +20,5 @@ $ git merge upstream/master -m "Update from template"
 $ git stash apply
 ```
 You may see merge conflicts (ie. lines of code which both your version and the original changed). VS code can help you resolve them.
+
+</div>
