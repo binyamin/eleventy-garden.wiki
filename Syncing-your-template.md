@@ -10,9 +10,9 @@ $ git fetch upstream
 $ git stash
 
 # Update repository
-$ git merge upstream/master -m "Update from template"
+$ git merge upstream/main -m "Update from template"
 
 # Recreate any uncommited changes
 $ git stash apply
 ```
-You may see merge conflicts (ie. lines of code which changed in both your version and the original). VS code can help you resolve them.
+You may see merge conflicts (ie. lines of code which changed in both your version and the original). VS Code can help you resolve them.
